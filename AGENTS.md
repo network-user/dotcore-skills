@@ -99,8 +99,10 @@ dotcore-skills/
 - [skills/text-naturalizer/SKILL.md](skills/text-naturalizer/SKILL.md) - естественная редактура сообщений, статей и профессиональной прозы без обещаний обхода детекторов
 - [skills/html-motion/SKILL.md](skills/html-motion/SKILL.md) - самостоятельные HTML-сцены и video-ready timeline: DotCore по умолчанию, selectable visual modes и browser QA
 - [skills/launch-video/SKILL.md](skills/launch-video/SKILL.md) - короткий ролик о проекте: изучение реальных функций, раскадровка, рендер, постер и подпись для публикации
-- [skills/android-development/SKILL.md](skills/android-development/SKILL.md) - Android development router и 37 модулей из android/skills
-- [skills/game-development/SKILL.md](skills/game-development/SKILL.md) - game development router, 79 модулей и playable-first workflow
+- [skills/android-development/SKILL.md](skills/android-development/SKILL.md) - Android development router и 42 модуля из android/skills
+- [skills/game-development/SKILL.md](skills/game-development/SKILL.md) - game development router, 79 игровых модулей и полный офлайн-набор Game Studios (78 скиллов, 49 ролей)
+- [skills/game-development/references/studio-operations.md](skills/game-development/references/studio-operations.md) - 75 операций, три режима rigor и ролевая модель
+- [skills/game-development/references/studio-coverage.md](skills/game-development/references/studio-coverage.md) - карта переноса Game Studios в Codex, Grok и OpenCode
 
 ## DotCore
 

@@ -6,6 +6,9 @@
 
 ### Added
 
+- Скилл `android-development`: маршрутизатор по 42 модулям из официального [`android/skills`](https://github.com/android/skills), локальный snapshot commit `34c494c3338b336e14c8b7af7f64da7c119a7884`; все модули, включая пять с `credential` в путях
+- Скилл `game-development`: маршрутизатор по 79 модулям из [`awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) и офлайн-набор [`claude-code-game-studios`](https://github.com/donchitos/claude-code-game-studios) - 783 файла, 78 SKILL.md, 49 агентов, hooks, rules, шаблоны и справочники, адаптированные как инструкции для Codex, Grok и OpenCode
+- `skills/game-development/references/studio-*.md`: краткие сценарии 75 операций, три уровня rigor, 14 доменных проверок, семь форм артефактов и карта переноса Game Studios
 - Скилл `pre-deploy-audit` - аудит репозитория перед деплоем/публикацией: два трека (утечки - секреты/ключи/PII/история git; код - инъекции, eval/exec, десериализация, authz, крипто), три уровня глубины, severity-гейт (Critical/High = провал); на PASS - отчёт в `docs/audit/` (снимок по дате + `latest.md`) и кликабельный на него бейдж аудита в README (блок `<!-- audit:start/end -->`)
 - Скилл `sync-project-rules` - лёгкая регенерация только правил проекта (`AGENTS.md` + `.cursor/rules/dotcore-project.mdc` + `CLAUDE.md` + `GEMINI.md`), без README, обложки, LoC и аудита
 - `.cursor/rules/dotcore-project.mdc`, `CLAUDE.md` - правила проекта для агентов

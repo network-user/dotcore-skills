@@ -28,6 +28,11 @@
 
 ## Identity
 
+- [credential-holder](android/identity/digital-credentials/credential-holder/SKILL.md)
+- [credential-issuer](android/identity/digital-credentials/credential-issuer/SKILL.md)
+- [credential-verifier](android/identity/digital-credentials/credential-verifier/SKILL.md)
+- [phone-number-verification](android/identity/digital-credentials/phone-number-verification/SKILL.md)
+- [restore-credentials](android/identity/restore-credentials/SKILL.md)
 - [verified-email](android/identity/verified-email/SKILL.md)
 
 ## Jetpack Compose

@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/Runtime-PowerShell%20%7C%20Bash-5391FE?style=flat" alt="Runtime" />
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-555?style=flat" alt="Platform" />
   <img src="https://img.shields.io/badge/Category-Agent%20Skills-orange?style=flat" alt="Category" />
-  <!-- loc:start --><img src="https://img.shields.io/badge/lines_of_code-24700-lightgrey?style=flat" alt="24700 lines of code" /><!-- loc:end -->
+  <!-- loc:start --><img src="https://img.shields.io/badge/lines_of_code-58451-lightgrey?style=flat" alt="58451 lines of code" /><!-- loc:end -->
 </p>
 
 <img src="docs/cover.svg" width="720" alt="dotcore-skills" />
@@ -39,8 +39,8 @@
 | [text-naturalizer](skills/text-naturalizer/) | Редактура сообщений и прозы без обещаний обхода детекторов | «сделай текст живым», «убери шаблонность» |
 | [launch-video](skills/launch-video/) | Короткий ролик по реальным функциям проекта: раскадровка, видео и подпись | «сделай launch video», «product demo» |
 | [html-motion](skills/html-motion/) | Автономные HTML-сцены; по умолчанию режим DotCore | «сгенерируй HTML-анимацию», «animated hero» |
-| [android-development](skills/android-development/) | Маршрутизатор для 37 Android-модулей и локальных справочных материалов | «Android-приложение», «Jetpack Compose», «Android API» |
-| [game-development](skills/game-development/) | Маршрутизатор для 79 game-dev модулей и playable-first workflow | «разработка игры», «Godot/Unity/Unreal», «игровой прототип» |
+| [android-development](skills/android-development/) | Маршрутизатор для 42 Android-модулей и локальных справочных материалов | «Android-приложение», «Jetpack Compose», «Android API» |
+| [game-development](skills/game-development/) | Маршрутизатор для 79 игровых модулей, полный офлайн-набор Game Studios (78 скиллов, 49 ролей) и переносимый workflow | «разработка игры», «Godot/Unity/Unreal», «игровой прототип» |
 | [_template](skills/_template/) | Заготовка нового скилла, не устанавливается | - |
 
 Как добавить скилл: [docs/ADDING_SKILL.md](docs/ADDING_SKILL.md).
@@ -120,10 +120,13 @@ dotcore-skills/
 │   ├── <name>/SKILL.md
 │   ├── android-development/
 │   │   ├── SKILL.md
-│   │   └── references/android/       # 37 Android-модулей
+│   │   └── references/android/       # 42 Android-модуля
 │   ├── game-development/
 │   │   ├── SKILL.md
-│   │   └── references/gamedev-skills/ # router и 79 игровых модулей
+│   │   └── references/
+│   │       ├── gamedev-skills/       # router и 79 игровых модулей
+│   │       ├── game-studios/         # полная копия шаблона Game Studios
+│   │       └── studio-*.md           # краткие инструкции и карта адаптации
 │   └── _template/                    # установщик пропускает
 ├── scripts/
 │   ├── agents.targets.json           # пути агентов

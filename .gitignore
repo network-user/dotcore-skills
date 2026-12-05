@@ -14,6 +14,7 @@ desktop.ini
 
 # Local agent and generated artifacts
 .claude/
+!skills/game-development/references/game-studios/.claude/
 _tmp_whisper_stills.py
 docs/internal-cloud-platform.svg
 skills/sepia.zip

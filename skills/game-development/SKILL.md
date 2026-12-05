@@ -52,3 +52,4 @@ description: >-
 | [references/studio-deliverables.md](references/studio-deliverables.md) | Создать brief, дизайн-документ, план, QA-отчёт или релизный материал |
 | [references/studio-quality.md](references/studio-quality.md) | Провести проверки кода, данных, сцен, UX и сборки |
 | [references/studio-coverage.md](references/studio-coverage.md) | Понять, как функции исходного Game Studios перенесены в пакет |
+| [references/game-studios/](references/game-studios/) | Полная офлайн-копия шаблона: 78 скиллов, 49 агентов, hooks, rules, шаблоны и справочники |
