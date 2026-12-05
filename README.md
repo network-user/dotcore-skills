@@ -28,7 +28,7 @@
 
 | Скилл | Назначение | Триггеры |
 |-------|------------|----------|
-| [generate-readme](skills/generate-readme/) | README в стандарте DotCore и правила агентов, короткие секции и схема по выбору | «обнови README», «полный режим», «настрой правила проекта» |
+| [generate-readme](skills/generate-readme/) | README в стандарте DotCore и правила агентов. Перед записью спрашивает уровень, степень иллюстраций и лицензию, текст секций короткий, схема по выбору | «обнови README», «полный режим», «настрой правила проекта» |
 | [sync-project-rules](skills/sync-project-rules/) | Только `AGENTS.md` и rule-файлы, без README, обложки и LoC | «обнови AGENTS.md», «синхронизируй правила проекта» |
 | [pre-deploy-audit](skills/pre-deploy-audit/) | Утечки и код перед деплоем или public; полный режим пишет findings и coverage ledger | «аудит безопасности», «найди уязвимости», «проверь на утечки» |
 | [generate-dotcore-image](skills/generate-dotcore-image/) | Картинки в стиле DotCore: генерация или restyle, raster либо SVG | «картинка в стиле dotcore», «перерисуй в .ядро» |
@@ -140,4 +140,6 @@ dotcore-skills/
 
 ## Лицензия
 
-Собственные материалы DotCore распространяются с All Rights Reserved; см. [LICENSE](LICENSE). Вложенные Android- и game-development материалы сохраняют исходные лицензии и уведомления в `skills/<name>/LICENSES/`.
+© 2026 DotCore.
+
+Исходный код открыт. Личное некоммерческое использование разрешено: запуск, локальная копия и правка для себя. Бизнес, коммерция, использование в организации или для заказчика, публикация и распространение требуют предварительного письменного согласия автора. Это не open source. См. [LICENSE](LICENSE). Вложенные Android- и game-development материалы сохраняют исходные лицензии и уведомления в `skills/<name>/LICENSES/`.
